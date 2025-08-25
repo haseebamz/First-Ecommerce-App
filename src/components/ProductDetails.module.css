@@ -1,0 +1,20 @@
+.ProductDetailsWrap {
+    
+}
+.productCategory{
+    font-size: 20px;
+    font-weight: 600;
+    color: green;
+       margin-bottom: 10px;
+    display: block;
+}
+.ratingWrap{
+    display: flex;
+    align-items: center;
+    gap: 3px;
+}
+.price{
+    font-size: 34px;
+    margin-top: 30px;
+ 
+}
